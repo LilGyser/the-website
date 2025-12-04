@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang+"en">
+    <head>
+        <title>the awesome timer</title>
+        <link href="stylesheet.css" rel="stylesheet" type="text/css">
+        <script src="app.js"></script>
+    </head>
+
+    <body>
+       <div class="timer">
+            <button onclick="hourUp()">up</button>
+            <p id="hour">0</p>
+            <button onclick="hourDown()">down</button>
+            <p>H</p>
+       </div>
+         <div class="timer2">
+            <button onclick="minuteUp()">up</button>
+            <p id="minute">0</p>
+            <button onclick="minuteDown()">down</button>
+            <p>M</p>
+       </div>
+         <div class="timer3">
+            <button onclick="secondUp()">up</button>
+            <p id="second">0</p>
+            <button onclick="secondDown()">down</button>
+            <p>S</p>
+       </div>
+
+       <div class="clearfix"></div>
+
+      <div class="start">
+       <button onclick="startTimer()">START TIMER</button>
+      </div>
+
+      <div class="modal" id="myModal">
+        <div class="modal-content">
+          <p>the time is uP! 2221321.</p>
+          <button onclick="closeModal()">CLSLOS</button>
+        </div>
+      </div>
+
+      
+    </body>
+</html>
+

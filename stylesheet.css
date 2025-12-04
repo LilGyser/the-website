@@ -1,0 +1,124 @@
+body {
+    background-color: rgb(122, 202, 255);
+    margin: 0;
+}
+
+
+
+.timer button {
+    width: 70px;
+    background-color: rgb(49, 200, 109);
+    color: rgb(12, 109, 63);
+    margin: 5px;
+    border-radius: 5px;
+}
+
+.timer p {
+    color:rgb(9, 46, 24);
+    border-width: 5px;
+    border-color:rgb(9, 46, 24);
+    border-style:groove;
+    padding: 5px;
+}
+
+.timer {
+    width: 10%;
+    text-align:center;
+}
+
+.timer2 button {
+    width: 70px;
+    background-color: rgb(49, 200, 109);
+    color: rgb(12, 109, 63);
+    margin: 5px;
+    border-radius: 5px;
+}
+
+.timer2 p {
+    color:rgb(9, 46, 24);
+    border-width: 5px;
+    border-color:rgb(9, 46, 24);
+    border-style:groove;
+    padding: 5px;
+}
+
+.timer2 {
+    width: 10%;
+    text-align:center;
+}
+
+.timer3 button {
+    width: 70px;
+    background-color: rgb(49, 200, 109);
+    color: rgb(12, 109, 63);
+    margin: 5px;
+    border-radius: 5px;
+}
+
+.timer3 p {
+    color:rgb(9, 46, 24);
+    border-width: 5px;
+    border-color:rgb(9, 46, 24);
+    border-style:groove;
+    padding: 5px;
+}
+
+.timer3 {
+    width: 10%;
+    text-align:center;
+}
+
+
+.timer {
+    float: left;
+}
+
+.timer2 {
+    float: left;
+}
+
+.timer3 {
+    float:left
+}
+
+.clearfix {
+    clear: both;
+}
+
+.start button {
+    width:30%;
+    background-color: rgb(49, 200, 109);
+    color: rgb(12, 109, 63);
+    border-radius: 10px;
+} 
+
+.modal button {
+    width:30%;
+    background-color: rgb(49, 200, 109);
+    color: rgb(12, 109, 63);
+    border-radius: 10px;
+}
+
+.modal {
+    position: fixed;
+    z-index: 1;
+    padding-top: 100px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(0, 0, 0, 0.9);
+    display: none;
+}
+
+.modal-content {
+    margin: auto;
+    display: block;
+    width: 80%;
+    text-align: center;
+    padding: 10px;
+    border-color: rgb(100, 202, 255);
+    border-width: 5px;
+    border-style: groove;
+    background-color: rgb(122, 202, 255);
+}
